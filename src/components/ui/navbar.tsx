@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
+import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Menu, X, Zap } from "lucide-react";
 
@@ -63,11 +64,11 @@ export const Navbar = () => {
 
           {/* CTA Buttons */}
           <div className="hidden md:flex items-center space-x-4">
-            <Button variant="ghost" size="sm">
-              Sign In
+            <Button variant="ghost" size="sm" asChild>
+              <Link to="/login">Sign In</Link>
             </Button>
-            <Button size="sm" className="shadow-glow">
-              Get Started
+            <Button size="sm" className="shadow-glow" asChild>
+              <Link to="/signup">Get Started</Link>
             </Button>
           </div>
 
@@ -103,11 +104,11 @@ export const Navbar = () => {
                 </a>
               ))}
               <div className="pt-4 space-y-2">
-                <Button variant="ghost" size="sm" className="w-full">
-                  Sign In
+                <Button variant="ghost" size="sm" className="w-full" asChild>
+                  <Link to="/login">Sign In</Link>
                 </Button>
-                <Button size="sm" className="w-full shadow-glow">
-                  Get Started
+                <Button size="sm" className="w-full shadow-glow" asChild>
+                  <Link to="/signup">Get Started</Link>
                 </Button>
               </div>
             </div>

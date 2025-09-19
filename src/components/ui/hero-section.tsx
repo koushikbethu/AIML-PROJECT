@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Play, ArrowRight, Mic, Brain, Zap } from "lucide-react";
 import heroImage from "@/assets/hero-ai-brain.jpg";
@@ -81,9 +82,11 @@ export const HeroSection = () => {
               transition={{ delay: 0.8, duration: 0.8 }}
               className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start"
             >
-              <Button size="lg" className="shadow-glow pulse-glow group">
-                Get Started Now
-                <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" />
+              <Button size="lg" className="shadow-glow pulse-glow group" asChild>
+                <Link to="/signup">
+                  Get Started Now
+                  <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                </Link>
               </Button>
               <Button variant="outline" size="lg" className="group">
                 <Play className="mr-2 w-4 h-4 group-hover:scale-110 transition-transform" />
