@@ -1,13 +1,13 @@
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Zap, Users, TrendingUp } from "lucide-react";
+import { ArrowRight, Mic, Users, TrendingUp, Brain } from "lucide-react";
 
 export const CTASection = () => {
   const stats = [
-    { icon: Users, value: "10,000+", label: "Active Users" },
-    { icon: Zap, value: "99.9%", label: "Uptime" },
-    { icon: TrendingUp, value: "500%", label: "ROI Increase" },
+    { icon: Users, value: "10,000+", label: "Job Seekers" },
+    { icon: Brain, value: "92%", label: "Success Rate" },
+    { icon: TrendingUp, value: "85%", label: "Improvement" },
   ];
 
   return (
@@ -25,31 +25,31 @@ export const CTASection = () => {
             transition={{ duration: 0.8 }}
             viewport={{ once: true }}
           >
-            <div className="inline-flex items-center px-4 py-2 rounded-full glass mb-8">
-              <Zap className="w-4 h-4 mr-2 text-primary" />
-              <span className="text-sm font-medium">Ready to Transform?</span>
+            <div className="inline-flex items-center px-4 py-2 rounded-full bg-gradient-to-r from-purple-100 to-blue-100 border border-purple-200 mb-8">
+              <Mic className="w-4 h-4 mr-2 text-purple-600" />
+              <span className="text-sm font-medium text-purple-800">Ready to Excel?</span>
             </div>
 
             <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold mb-6">
-              Start Building with{" "}
-              <span className="text-gradient">Behav AI</span>
+              Land Your Dream Job with{" "}
+              <span className="bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent">Behav AI</span>
             </h2>
 
             <p className="text-xl text-muted-foreground mb-12 max-w-3xl mx-auto">
-              Join thousands of companies already using Behav to revolutionize 
-              their voice processing workflows. Get started in minutes.
+              Join thousands of professionals who have improved their interview skills 
+              with our AI-powered platform. Start practicing today.
             </p>
 
             {/* CTA Buttons */}
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-16">
-              <Button size="lg" className="shadow-glow pulse-glow group text-lg px-8 py-4" asChild>
+              <Button size="lg" className="bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 shadow-lg group text-lg px-8 py-4" asChild>
                 <Link to="/signup">
-                  Start Free Trial
-                  <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
+                  Start Free Practice
+                  <Mic className="ml-2 w-5 h-5 group-hover:scale-110 transition-transform" />
                 </Link>
               </Button>
-              <Button variant="outline" size="lg" className="text-lg px-8 py-4">
-                Schedule Demo
+              <Button variant="outline" size="lg" className="border-purple-200 text-purple-700 hover:bg-purple-50 text-lg px-8 py-4">
+                Watch Demo
               </Button>
             </div>
 
@@ -65,13 +65,13 @@ export const CTASection = () => {
                   className="text-center"
                 >
                   <div className="flex justify-center mb-3">
-                    <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center">
-                      <stat.icon className="w-6 h-6 text-primary" />
-                    </div>
+                  <div className="w-12 h-12 rounded-xl bg-purple-100 flex items-center justify-center">
+                    <stat.icon className="w-6 h-6 text-purple-600" />
                   </div>
-                  <div className="text-2xl font-bold text-primary mb-1">
-                    {stat.value}
-                  </div>
+                </div>
+                <div className="text-2xl font-bold text-purple-600 mb-1">
+                  {stat.value}
+                </div>
                   <div className="text-sm text-muted-foreground">
                     {stat.label}
                   </div>
@@ -88,14 +88,14 @@ export const CTASection = () => {
               className="mt-16 p-6 glass-card rounded-2xl"
             >
               <p className="text-sm text-muted-foreground mb-4">
-                Trusted by industry leaders
+                Trusted by job seekers at top companies
               </p>
               <div className="flex flex-wrap justify-center items-center gap-8 opacity-60">
-                {/* Placeholder for company logos */}
-                <div className="h-8 w-24 bg-muted rounded"></div>
-                <div className="h-8 w-24 bg-muted rounded"></div>
-                <div className="h-8 w-24 bg-muted rounded"></div>
-                <div className="h-8 w-24 bg-muted rounded"></div>
+                {/* Company placeholders */}
+                <div className="text-lg font-bold text-gray-400">Google</div>
+                <div className="text-lg font-bold text-gray-400">Microsoft</div>
+                <div className="text-lg font-bold text-gray-400">Amazon</div>
+                <div className="text-lg font-bold text-gray-400">Meta</div>
               </div>
             </motion.div>
           </motion.div>

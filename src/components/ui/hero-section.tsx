@@ -45,10 +45,10 @@ export const HeroSection = () => {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.2, duration: 0.6 }}
-              className="inline-flex items-center px-4 py-2 rounded-full glass mb-6"
+              className="inline-flex items-center px-4 py-2 rounded-full bg-gradient-to-r from-purple-100 to-blue-100 border border-purple-200 mb-6"
             >
-              <Zap className="w-4 h-4 mr-2 text-primary" />
-              <span className="text-sm font-medium">AI-Powered Voice Processing</span>
+              <Brain className="w-4 h-4 mr-2 text-purple-600" />
+              <span className="text-sm font-medium text-purple-800">AI Behavioral Interview Platform</span>
             </motion.div>
 
             {/* Main Heading */}
@@ -58,9 +58,9 @@ export const HeroSection = () => {
               transition={{ delay: 0.4, duration: 0.8 }}
               className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-6"
             >
-              Transform{" "}
-              <span className="text-gradient">Voice to Intelligence</span>{" "}
-              with Behav
+              Master{" "}
+              <span className="bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent">Behavioral Interviews</span>{" "}
+              with AI
             </motion.h1>
 
             {/* Subtitle */}
@@ -70,9 +70,9 @@ export const HeroSection = () => {
               transition={{ delay: 0.6, duration: 0.8 }}
               className="text-lg text-muted-foreground mb-8 max-w-2xl"
             >
-              Revolutionary AI platform that converts speech to intelligent insights. 
-              From voice recognition to natural language processing, unlock the power 
-              of conversational AI for your business.
+              Practice with our AI interviewer, get real-time voice analysis, and receive 
+              personalized feedback to ace your next behavioral interview. Build confidence 
+              with data-driven insights.
             </motion.p>
 
             {/* CTA Buttons */}
@@ -82,13 +82,13 @@ export const HeroSection = () => {
               transition={{ delay: 0.8, duration: 0.8 }}
               className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start"
             >
-              <Button size="lg" className="shadow-glow pulse-glow group" asChild>
+              <Button size="lg" className="bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 shadow-lg group" asChild>
                 <Link to="/signup">
-                  Get Started Now
-                  <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                  Start Free Interview
+                  <Mic className="ml-2 w-4 h-4 group-hover:scale-110 transition-transform" />
                 </Link>
               </Button>
-              <Button variant="outline" size="lg" className="group">
+              <Button variant="outline" size="lg" className="group border-purple-200 text-purple-700 hover:bg-purple-50">
                 <Play className="mr-2 w-4 h-4 group-hover:scale-110 transition-transform" />
                 Watch Demo
               </Button>
@@ -99,19 +99,19 @@ export const HeroSection = () => {
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 1, duration: 0.8 }}
-              className="grid grid-cols-3 gap-6 mt-12 pt-8 border-t border-border"
+              className="grid grid-cols-3 gap-6 mt-12 pt-8 border-t border-purple-100"
             >
               <div className="text-center lg:text-left">
-                <div className="text-2xl font-bold text-primary">99.9%</div>
-                <div className="text-sm text-muted-foreground">Accuracy</div>
+                <div className="text-2xl font-bold text-purple-600">92%</div>
+                <div className="text-sm text-muted-foreground">Success Rate</div>
               </div>
               <div className="text-center lg:text-left">
-                <div className="text-2xl font-bold text-primary">50ms</div>
-                <div className="text-sm text-muted-foreground">Response Time</div>
+                <div className="text-2xl font-bold text-purple-600">10K+</div>
+                <div className="text-sm text-muted-foreground">Interviews</div>
               </div>
               <div className="text-center lg:text-left">
-                <div className="text-2xl font-bold text-primary">100+</div>
-                <div className="text-sm text-muted-foreground">Languages</div>
+                <div className="text-2xl font-bold text-purple-600">4.9★</div>
+                <div className="text-sm text-muted-foreground">User Rating</div>
               </div>
             </motion.div>
           </motion.div>

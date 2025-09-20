@@ -17,47 +17,47 @@ export const FeaturesSection = () => {
   const features = [
     {
       icon: Mic,
-      title: "Voice Recognition",
-      description: "Advanced speech-to-text with 99.9% accuracy across 100+ languages and dialects.",
+      title: "Voice Analysis",
+      description: "Real-time analysis of tone, pace, clarity, and confidence levels during interviews.",
       gradient: "from-blue-500 to-cyan-500"
     },
     {
       icon: Brain,
-      title: "AI Processing",
-      description: "Intelligent analysis and natural language understanding powered by advanced LLM technology.",
+      title: "AI Interviewer",
+      description: "Practice with our intelligent AI that asks behavioral questions and provides feedback.",
       gradient: "from-purple-500 to-pink-500"
     },
     {
       icon: Zap,
-      title: "Real-time Processing",
-      description: "Lightning-fast processing with sub-50ms response times for instant insights.",
+      title: "Instant Feedback",
+      description: "Get immediate insights on your performance with actionable improvement suggestions.",
       gradient: "from-yellow-500 to-orange-500"
     },
     {
       icon: Shield,
-      title: "Enterprise Security",
-      description: "Bank-grade encryption and compliance with GDPR, HIPAA, and SOC 2 standards.",
+      title: "STAR Method",
+      description: "Master the Situation, Task, Action, Result framework with guided practice sessions.",
       gradient: "from-green-500 to-emerald-500"
     },
     {
       icon: Clock,
-      title: "24/7 Availability",
-      description: "Always-on processing with 99.99% uptime and global infrastructure support.",
+      title: "Progress Tracking",
+      description: "Monitor your improvement over time with detailed analytics and performance metrics.",
       gradient: "from-indigo-500 to-purple-500"
     },
     {
       icon: Globe,
-      title: "Global Scale",
-      description: "Worldwide deployment with edge computing for optimal performance anywhere.",
+      title: "Interview Types",
+      description: "Practice leadership, teamwork, problem-solving, and communication scenarios.",
       gradient: "from-teal-500 to-blue-500"
     }
   ];
 
   const benefits = [
-    "Reduce operational costs by 60%",
-    "Improve customer satisfaction by 40%",
-    "Scale voice processing infinitely",
-    "Deploy in minutes, not months"
+    "Improve interview performance by 85%",
+    "Build confidence with AI practice sessions",
+    "Master behavioral question frameworks",
+    "Get hired faster with data-driven insights"
   ];
 
   return (
@@ -77,11 +77,11 @@ export const FeaturesSection = () => {
           </div>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6">
             Everything you need for{" "}
-            <span className="text-gradient">Voice AI</span>
+            <span className="bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent">Interview Success</span>
           </h2>
           <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
-            Comprehensive AI-powered voice processing platform with enterprise-grade 
-            features designed for modern businesses.
+            Comprehensive AI-powered behavioral interview platform designed to help you 
+            practice, improve, and ace your next job interview.
           </p>
         </motion.div>
 
@@ -141,11 +141,11 @@ export const FeaturesSection = () => {
             viewport={{ once: true }}
           >
             <h3 className="text-3xl font-bold mb-6">
-              Advanced Voice <span className="text-gradient">Processing</span>
+              Advanced <span className="bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent">Voice Analysis</span>
             </h3>
             <p className="text-lg text-muted-foreground mb-8">
-              Transform any audio input into structured, actionable data with our 
-              state-of-the-art voice processing engine.
+              Get real-time feedback on your speaking patterns, tone, and delivery 
+              to improve your interview communication skills.
             </p>
             <div className="space-y-4">
               {benefits.map((benefit, index) => (
@@ -173,30 +173,30 @@ export const FeaturesSection = () => {
             className="lg:order-last"
           >
             <h3 className="text-3xl font-bold mb-6">
-              Intelligent <span className="text-gradient">Dashboard</span>
+              Intelligent <span className="bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent">Progress Tracking</span>
             </h3>
             <p className="text-lg text-muted-foreground mb-8">
-              Monitor, analyze, and optimize your voice processing workflows 
-              with our comprehensive analytics dashboard.
+              Track your interview performance over time with detailed analytics 
+              and personalized improvement recommendations.
             </p>
             <div className="space-y-4">
               <div className="flex items-center">
-                <div className="w-8 h-8 rounded-lg bg-primary/10 flex items-center justify-center mr-3">
-                  <Clock className="w-4 h-4 text-primary" />
+                <div className="w-8 h-8 rounded-lg bg-purple-100 flex items-center justify-center mr-3">
+                  <Clock className="w-4 h-4 text-purple-600" />
                 </div>
-                <span>Real-time performance monitoring</span>
+                <span>Real-time interview performance tracking</span>
               </div>
               <div className="flex items-center">
-                <div className="w-8 h-8 rounded-lg bg-primary/10 flex items-center justify-center mr-3">
-                  <Brain className="w-4 h-4 text-primary" />
+                <div className="w-8 h-8 rounded-lg bg-purple-100 flex items-center justify-center mr-3">
+                  <Brain className="w-4 h-4 text-purple-600" />
                 </div>
-                <span>AI-powered insights and recommendations</span>
+                <span>AI-powered behavioral insights</span>
               </div>
               <div className="flex items-center">
-                <div className="w-8 h-8 rounded-lg bg-primary/10 flex items-center justify-center mr-3">
-                  <Zap className="w-4 h-4 text-primary" />
+                <div className="w-8 h-8 rounded-lg bg-purple-100 flex items-center justify-center mr-3">
+                  <Zap className="w-4 h-4 text-purple-600" />
                 </div>
-                <span>Automated workflow optimization</span>
+                <span>Personalized improvement recommendations</span>
               </div>
             </div>
           </motion.div>
